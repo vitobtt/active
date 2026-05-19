@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Perfil - Box Model</title>
+    <!-- Conectamos el CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+        CONTEXTO:
+        Esta página muestra una tarjeta de perfil sencilla para practicar el "modelo de cajas" (box model) de CSS.
+        Elementos clave a observar: margin, padding, border, width, height y box-sizing.
+    -->
+
+    <main class="contenedor">
+        <!-- Tarjeta de ejemplo 1 -->
+        <article class="tarjeta">
+            <!-- Contenido (IMG, título y párrafo) -->
+            <img src="img/perfil.png" alt="Foto de perfil" class="foto">
+            <h1 class="titulo">Carmen Jarque</h1>
+            <p class="descripcion">
+                Profesora de informática. Me gusta el diseño web y la docencia creativa.
+            </p>
+            <a class="boton" href="#" title="Abrir contacto">Contactar</a>
+        </article>
+
+        <!-- Tarjeta de ejemplo 2 (para comparar márgenes/padding) -->
+        <article class="tarjeta variante">
+            <img src="img/donvito.jpg" alt="Foto de perfil" class="foto">
+            <h2 class="titulo">Vito Carlos Bottiglieri</h2>
+            <p class="descripcion">
+                Desarrollador en formación. Practicando el box model y CSS basico.
+            </p>
+            <a class="boton" href="#" title="Abrir portfolio">Ver portfolio</a>
+        </article>
+
+        <!-- Tarjeta de ejemplo 3 (para comparar márgenes/padding) -->
+        <article class="tarjeta variante3">
+            <img src="img/tonystark.jpg" alt="Foto de perfil" class="foto">
+            <h2 class="titulo">Tony Stark</h2>
+            <p class="descripcion">
+                Desarrollador en IA. Practicando para poder salvar el mundo.
+            </p>
+            <a class="boton" href="#" title="Abrir portfolio">Ver portfolio</a>
+        </article>
+    </main>
+
+    <!-- Sugerencias de práctica (comentadas) -->
+    <!--
+        EJERCICIOS RAPIDOS:
+        1) Cambia el padding de .tarjeta y observa cómo crece hacia adentro.
+        2) Cambia el margin de .tarjeta y observa el espacio externo entre tarjetas.
+        3) Añade border: 4px dashed a .tarjeta y .variante para comparar.
+        4) Cambia width/height en .foto para ver cómo afecta el circulo.
+        5) Activa/desactiva box-shadow para notar el relieve visual.
+
+    -->
+</body>
+</html>
